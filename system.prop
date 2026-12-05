@@ -1,3 +1,8 @@
+# Hardware Description
+ro.device.chipset=Qualcomm Snapdragon 665
+ro.device.display_resolution=1080x2340
+ro.device.colorbody_phone=Neptune Blue
+
 # Bluetooth
 persist.bluetooth.bqr.event_mask=14
 persist.bluetooth.bqr.min_interval_ms=500
